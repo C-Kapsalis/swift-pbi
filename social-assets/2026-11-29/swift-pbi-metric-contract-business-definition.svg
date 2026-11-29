@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Model metadata is not the business definition</title>
+<desc id="d">swift-pbi extracts DAX, formats, descriptions, columns, sources and relationships. A metric owner still defines numerator, denominator, grain, scope and inclusion rules.</desc>
+<rect width="1200" height="675" fill="#F7F8FA"/><rect width="14" height="675" fill="#2456A6"/>
+<text x="72" y="66" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+<text x="72" y="135" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#10213A">Model metadata is not the business definition</text>
+<text x="72" y="178" font-family="Arial,sans-serif" font-size="22" fill="#475569">Extraction makes a model inspectable; it does not settle what the metric means.</text>
+<rect x="72" y="240" width="480" height="245" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/>
+<text x="105" y="285" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#2456A6">EXTRACTED FROM PBIP / TMDL</text>
+<text x="105" y="335" font-family="Arial,sans-serif" font-size="23" fill="#10213A">DAX expressions</text>
+<text x="105" y="372" font-family="Arial,sans-serif" font-size="23" fill="#10213A">Formats and descriptions</text>
+<text x="105" y="409" font-family="Arial,sans-serif" font-size="23" fill="#10213A">Columns, sources, relationships</text>
+<rect x="648" y="240" width="480" height="245" rx="18" fill="#FFFFFF" stroke="#F2C078" stroke-width="2"/>
+<text x="681" y="285" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#B45309">DEFINED BY A METRIC OWNER</text>
+<text x="681" y="335" font-family="Arial,sans-serif" font-size="23" fill="#10213A">Numerator and denominator</text>
+<text x="681" y="372" font-family="Arial,sans-serif" font-size="23" fill="#10213A">Grain and scope</text>
+<text x="681" y="409" font-family="Arial,sans-serif" font-size="23" fill="#10213A">Inclusion and exclusion rules</text>
+<path d="M552 362 H648" stroke="#2456A6" stroke-width="4" fill="none"/><path d="M635 349 L648 362 L635 375" stroke="#2456A6" stroke-width="4" fill="none"/>
+<text x="72" y="535" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#2456A6">The handoff needs both layers.</text>
+<line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+<text x="72" y="648" font-family="Arial,sans-serif" font-size="17" fill="#64748B">SWIFT-PBI · metric_contract.py · Conceptual separation, not synthetic data.</text>
+</svg>
