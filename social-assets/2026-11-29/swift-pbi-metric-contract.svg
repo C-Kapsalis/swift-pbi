@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">A metric contract is more than DAX</title>
+  <desc id="d">The extractor records model definitions and source lineage, with explicit blind spots.. SWIFT-PBI · metric_contract.py · Power Query row filters remain outside the extractor.</desc>
+  <rect width="1200" height="675" fill="#F7F8FA"/>
+  <rect x="0" y="0" width="14" height="675" fill="#2456A6"/>
+  <text x="72" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#64748B">FIELD NOTES / 29 NOV 2026</text>
+  <text x="72" y="135" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#10213A">A metric contract is more than DAX</text>
+  <text x="72" y="178" font-family="Arial, sans-serif" font-size="22" fill="#475569">The extractor records model definitions and source lineage, with explicit blind spots.</text>
+  <rect x="72" y="248" width="220" height="145" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="94" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">PBIP / TMDL</text><text x="94" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Read-only model files.</text><path d="M292 320 H345" stroke="#2456A6" stroke-width="4"/><path d="M332 307 L345 320 L332 333" stroke="#2456A6" stroke-width="4" fill="none"/><rect x="365" y="235" width="360" height="170" rx="18" fill="#EEF4FF" stroke="#9DB8E6" stroke-width="2"/><text x="387" y="275" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">EXTRACTED CONTRACT</text><text x="387" y="310" font-family="Arial, sans-serif" font-size="18" fill="#475569">Measures · DAX · format · description\nTables · columns · sources · relationships</text><rect x="770" y="248" width="358" height="145" rx="18" fill="#FFF7ED" stroke="#F2C078" stroke-width="2"/><text x="792" y="288" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#10213A">SEPARATE CHECK</text><text x="792" y="323" font-family="Arial, sans-serif" font-size="18" fill="#475569">Power Query row filters\nare not visible to this script.</text><text x="72" y="490" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#B45309">A parsed measure is not the whole data definition.</text>
+  
+  <line x1="72" y1="612" x2="1128" y2="612" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="72" y="648" font-family="Arial, sans-serif" font-size="17" fill="#64748B">SWIFT-PBI · metric_contract.py · Power Query row filters remain outside the extractor.</text>
+</svg>
