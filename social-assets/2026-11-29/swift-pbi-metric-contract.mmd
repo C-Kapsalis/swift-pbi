@@ -1,0 +1,14 @@
+---
+title: swift-pbi metric contract — extracted scope and blind spot
+---
+flowchart LR
+  A["PBIP / TMDL"] --> B["metric_contract.py"]
+  B --> C["Measures: DAX, format, description"]
+  B --> D["Tables, columns, sources, relationships"]
+  E["Power Query row filters"] --> F["Separate check required"]
+  classDef source fill:#F2F4F7,stroke:#B8C0CC,color:#1B1F24
+  classDef extract fill:#EEF4FF,stroke:#9DB8F2,color:#1B1F24
+  classDef caveat fill:#FFF0E5,stroke:#F0B48A,color:#1B1F24
+  class A source
+  class B,C,D extract
+  class E,F caveat
