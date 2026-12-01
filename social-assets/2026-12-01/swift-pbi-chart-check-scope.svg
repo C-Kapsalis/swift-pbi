@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">A green check has a scope</title>
+<desc id="desc">The swift-pbi chart-style skill checks report bindings, bookmarks and selector conventions, but does not validate business meaning or prove that Power BI Desktop opens the report.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="142" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#172B3A">A green check has a scope</text>
+<text x="112" y="190" font-family="Arial, sans-serif" font-size="24" fill="#53616B">Structural validation is not semantic validation.</text>
+<rect x="112" y="244" width="460" height="270" rx="18" fill="#EAF1E9" stroke="#B5C9B2" stroke-width="2"/>
+<text x="152" y="296" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#426B45">CHECKS</text>
+<text x="152" y="350" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">✓ Bindings and references</text>
+<text x="152" y="399" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">✓ Bookmarks and selections</text>
+<text x="152" y="448" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">✓ Selector conventions</text>
+<rect x="628" y="244" width="460" height="270" rx="18" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="668" y="296" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#94602D">NOT PROVEN</text>
+<text x="668" y="350" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">× Measure meaning is correct</text>
+<text x="668" y="399" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">× Report opens in Desktop</text>
+<text x="668" y="448" font-family="Arial, sans-serif" font-size="25" fill="#172B3A">× Business result is valid</text>
+<text x="112" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#315B7A">SWIFT-PBI · CHART-STYLE SKILL</text>
+</rect>
+</svg>
