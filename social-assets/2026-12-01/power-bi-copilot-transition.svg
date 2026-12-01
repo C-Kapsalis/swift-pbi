@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Power BI Copilot transition</title>
+<desc id="desc">The new Microsoft Copilot tenant setting in Power BI and Fabric defaults on 8 December 2026. The standalone Power BI Copilot setting defaults off on that date and the standalone experiences retire on 15 January 2027. Report-pane Copilot remains.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="140" font-family="Arial, sans-serif" font-size="49" font-weight="700" fill="#172B3A">Power BI Copilot transition</text>
+<text x="112" y="190" font-family="Arial, sans-serif" font-size="24" fill="#53616B">Two admin dates; one standalone experience is being retired.</text>
+<rect x="112" y="252" width="442" height="184" rx="18" fill="#EAF1F5" stroke="#B9C9D8" stroke-width="2"/>
+<text x="150" y="307" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#315B7A">8 DEC 2026</text>
+<text x="150" y="355" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">New Microsoft Copilot setting</text>
+<text x="150" y="390" font-family="Arial, sans-serif" font-size="22" fill="#53616B">Defaults on; standalone setting off</text>
+<rect x="646" y="252" width="442" height="184" rx="18" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="684" y="307" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#94602D">15 JAN 2027</text>
+<text x="684" y="355" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">Standalone Power BI Copilot</text>
+<text x="684" y="390" font-family="Arial, sans-serif" font-size="22" fill="#53616B">Standalone and App Copilot retire</text>
+<rect x="112" y="466" width="976" height="58" rx="12" fill="#EAF1E9"/>
+<text x="600" y="504" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#426B45">Report-pane Copilot remains · new experience is a preview</text>
+<text x="112" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#315B7A">MICROSOFT LEARN · ADMINISTRATOR TRANSITION</text>
+</rect>
+</svg>
