@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Power BI Copilot transition: visibility is not access</title>
+<desc id="desc">The new Microsoft Copilot entry point in Power BI and Fabric defaults on 8 December 2026. A separate Microsoft 365 setting must also enable Fabric data in Microsoft Copilot; otherwise the entry point may appear without Fabric data access. Standalone Power BI Copilot and App Copilot retire 15 January 2027; report-pane Copilot remains.</desc>
+<rect width="1200" height="675" fill="#F5F3ED"/>
+<rect x="64" y="58" width="1072" height="559" rx="28" fill="#FFFEFA" stroke="#D8D4C9" stroke-width="2"/>
+<text x="112" y="140" font-family="Arial, sans-serif" font-size="47" font-weight="700" fill="#172B3A">Power BI Copilot: visibility is not access</text>
+<text x="112" y="190" font-family="Arial, sans-serif" font-size="24" fill="#53616B">Preview transition · two admin controls · one retirement date</text>
+<rect x="112" y="242" width="294" height="208" rx="18" fill="#EAF1F5" stroke="#B9C9D8" stroke-width="2"/>
+<text x="144" y="291" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#315B7A">8 DEC</text>
+<text x="144" y="337" font-family="Arial, sans-serif" font-size="23" fill="#172B3A">New entry point</text>
+<text x="144" y="374" font-family="Arial, sans-serif" font-size="21" fill="#53616B">Tenant default ON</text>
+<text x="144" y="414" font-family="Arial, sans-serif" font-size="18" fill="#53616B">Preview</text>
+<rect x="453" y="242" width="294" height="208" rx="18" fill="#F8F0E4" stroke="#D9BE93" stroke-width="2"/>
+<text x="485" y="291" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#94602D">M365 SETTING</text>
+<text x="485" y="337" font-family="Arial, sans-serif" font-size="22" fill="#172B3A">Fabric data available</text>
+<text x="485" y="373" font-family="Arial, sans-serif" font-size="22" fill="#172B3A">in Microsoft Copilot</text>
+<text x="485" y="414" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#94602D">Must also be enabled</text>
+<rect x="794" y="242" width="294" height="208" rx="18" fill="#EAF1E9" stroke="#B5C9B2" stroke-width="2"/>
+<text x="826" y="291" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#426B45">15 JAN</text>
+<text x="826" y="337" font-family="Arial, sans-serif" font-size="22" fill="#172B3A">Standalone + App</text>
+<text x="826" y="373" font-family="Arial, sans-serif" font-size="22" fill="#172B3A">Copilot retire</text>
+<text x="826" y="414" font-family="Arial, sans-serif" font-size="18" fill="#426B45">Report-pane remains</text>
+<rect x="112" y="478" width="976" height="60" rx="12" fill="#F7E9E5"/>
+<text x="600" y="517" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9A493B">The button can appear while Fabric data access is still disabled</text>
+<text x="112" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#315B7A">MICROSOFT LEARN · ADMINISTRATOR TRANSITION</text>
+</rect>
+</svg>
