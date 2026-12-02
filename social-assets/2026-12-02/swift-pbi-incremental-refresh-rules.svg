@@ -1,0 +1,45 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Incremental refresh has two failure paths</title><desc id="svgdesc">swift-pbi's catalog separates missing coverage from a mismatched policy.</desc>
+<defs>
+  <style>
+    text{font-family:Inter,Arial,sans-serif}
+    .k{font-size:17px;font-weight:700;letter-spacing:3px;fill:#78C9F2}
+    .h{font-size:39px;font-weight:700;fill:#F0F5FA}
+    .s{font-size:21px;fill:#AEBCCD}
+    .panel{fill:#121F30;stroke:#304257;stroke-width:2}
+    .panel2{fill:#17283B;stroke:#3A526B;stroke-width:2}
+    .head{font-size:25px;font-weight:700;fill:#F0F5FA}
+    .body{font-size:20px;fill:#D8E3EE}
+    .small{font-size:17px;fill:#AEBCCD}
+    .blue{fill:#78C9F2}
+    .green{fill:#9BE2C1}
+    .amber{fill:#F5C76A}
+    .red{fill:#F18A8A}
+    .muted{fill:#8294A9}
+    .stroke{stroke:#587087;stroke-width:3;fill:none}
+    .dash{stroke:#F5C76A;stroke-width:3;stroke-dasharray:8 8;fill:none}
+  </style>
+</defs>
+<rect width="1200" height="675" fill="#0B1421"/>
+<circle cx="1100" cy="72" r="180" fill="#10243A" opacity=".55"/>
+<text x="64" y="58" class="k">FIELD NOTE / 02 DEC 2026</text>
+<text x="64" y="116" class="h">Incremental refresh has two failure paths</text>
+<text x="64" y="153" class="s">swift-pbi's catalog separates missing coverage from a mismatched policy.</text>
+
+ <rect x="64" y="210" width="450" height="142" rx="18" class="panel"/>
+ <text x="92" y="250" class="k">SOURCE</text><text x="92" y="298" class="head">M partition source</text>
+ <text x="92" y="330" class="small">RangeStart / RangeEnd window</text>
+ <rect x="686" y="210" width="450" height="142" rx="18" class="panel"/>
+ <text x="714" y="250" class="k">POLICY</text><text x="714" y="298" class="head">refreshPolicy.sourceExpression</text>
+ <text x="714" y="330" class="small">Must match the partition source</text>
+ <path d="M514 282 H686" class="stroke"/><path d="M671 269 L686 282 L671 295" class="stroke"/>
+ <rect x="64" y="402" width="500" height="130" rx="18" fill="#3A2C1D" stroke="#B88A42" stroke-width="2"/>
+ <text x="92" y="444" class="k amber">P002 / OPT-IN WARNING</text><text x="92" y="486" class="head">Eligible fact has no policy</text>
+ <rect x="636" y="402" width="500" height="130" rx="18" fill="#3A2024" stroke="#B75F69" stroke-width="2"/>
+ <text x="664" y="444" class="k red">P001 / ERROR</text><text x="664" y="486" class="head">Policy source has drifted</text>
+ <text x="64" y="574" class="small">P001's fixer is marked unsafe and runs only when explicitly selected.</text>
+ 
+<line x1="64" y1="615" x2="1136" y2="615" stroke="#304257" stroke-width="2"/>
+<text x="64" y="649" class="small">SWIFT-PBI · PINNED PREFLIGHT RULE CATALOG</text>
+</svg>
