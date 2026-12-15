@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">swift-pbi separates mechanical fixes from informational findings</title><desc id="d">Mechanical defects can be fixed by tools; informational findings such as missing descriptions and formatting decisions remain for a person.</desc>
+<rect width="1200" height="675" fill="#101820"/>
+<text x="72" y="90" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Not every finding should be auto-fixed.</text>
+<text x="72" y="145" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="24">swift-pbi separates mechanical repair from missing business meaning.</text>
+<rect x="72" y="220" width="500" height="300" rx="20" fill="#1D3440" stroke="#69A7B9" stroke-width="2"/>
+<rect x="628" y="220" width="500" height="300" rx="20" fill="#342C22" stroke="#D3A85C" stroke-width="2"/>
+<text x="112" y="280" fill="#A9D7E8" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700">MECHANICAL</text>
+<text x="112" y="345" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">Tool can repair</text>
+<text x="112" y="400" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="20">A bounded, testable defect</text>
+<text x="668" y="280" fill="#E8C987" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700">INFORMATIONAL</text>
+<text x="668" y="345" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">Person must decide</text>
+<text x="668" y="395" fill="#E4D9C6" font-family="Inter,Arial,sans-serif" font-size="18">Descriptions · format strings</text>
+<text x="668" y="430" fill="#E4D9C6" font-family="Inter,Arial,sans-serif" font-size="18">DAX style notes · calendar columns</text>
+<text x="72" y="575" fill="#F4F1EA" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Eight informational findings are left untouched in the documented demo.</text>
+<text x="72" y="620" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="18">All model examples are fictional · README at v1.2.1</text>
+<text x="1128" y="648" text-anchor="end" fill="#AEBBC4" font-family="Inter,Arial,sans-serif" font-size="18">SWIFT-PBI</text>
+</svg>
